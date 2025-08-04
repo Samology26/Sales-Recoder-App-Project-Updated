@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>New Life Pharmaceuticals - Sales Recorder App</title>
+   <link rel="stylesheet" href="w3.css">
+   <link rel="shortcut icon" href="images.ico" type="image/x-icon">
+  <style>
+    body, html {
+      height: 100vh;
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-image: url(asset/drugimage.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      /* background: linear-gradient(135deg, #1E90FF, #00CED1); */
+      color: white;
+      text-align: center;
+      overflow-y: hidden;
+    }
+    .cover-container {
+      text-align: center;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 70%;
+      text-align: center;
+      padding: 20px;
+      border-radius: 2rem;
+      box-shadow: 0.5rem 0.5rem 1rem black;
+    }
+    h1 {
+      font-size: 3.5rem;
+      margin-bottom: 0;
+      font-weight: 700;
+      color: #006d9c;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+    }
+    p.subtitle {
+      font-size: 1.3rem;
+      margin: 10px 0 40px 0;
+      font-weight: 500;
+      color: black;
+    }
+    .btn-dashboard {
+      font-size: 1.25rem;
+      padding: 15px 40px;
+      border-radius: 30px;
+      background-color: #006d9c;
+      border: none;
+      color: white;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+      transition: background-color 0.3s;
+    }
+    .btn-dashboard:hover {
+      background-color: darkgray;
+      color: black;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    }
+
+    .overlay {
+      background-color: #006d9c5e;
+      height: 100vh;
+      padding-top: 10rem;
+    }
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2.5rem;
+      }
+      p.subtitle {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+     <div class="cover-container w3-white w3-round-large w3-padding-64" style="max-width: 600px; background: white;">
+    <img src="asset/imagesly.png" alt="">
+    <h1>New Life Pharmaceuticals</h1>
+    <p class="subtitle">Sales Recorder Application</p>
+    <a href="dashboard.html" class="btn-dashboard w3-button">Go to Dashboard</a>
+  </div>
+  </div>
+ 
+  
+</body>
+</html> 
+
+

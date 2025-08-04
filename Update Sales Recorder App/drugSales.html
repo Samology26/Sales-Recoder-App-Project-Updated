@@ -1,0 +1,117 @@
+<!-- drugSales.html -->
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sales Recorder Application</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="shortcut icon" href="asset/images.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./asset/css/w3.css" />
+    <link rel="stylesheet" href="./asset/css/gapi.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <style>
+        html,
+        body,
+        h1,
+        h2,
+        h3,
+        h4,
+        h5 {
+            font-family: "Raleway", sans-serif;
+        }
+    </style>
+</head>
+
+<body class="w3-light-grey">
+    <!-- Top container -->
+    <div class="w3-bar w3-top w3-black w3-large" style="z-index: 4">
+        <button class="w3-bar-item w3-button w3-hide-large w3-hover-none w3-hover-text-light-grey" onclick="w3_open();">
+            <i class="fa fa-bars"></i>  Menu
+        </button>
+        <span class="w3-bar-item w3-right">New Life Pharmaceuticals Store</span>
+    </div>
+
+    <!-- Sidebar/menu -->
+    <nav class="w3-sidebar w3-collapse w3-white w3-animate-left" style="z-index: 3; width: 300px" id="mySidebar">
+        <br />
+        <div style="text-align: center; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;"
+            class="w3-container w3-row">
+            <h4>New Life </br>
+                Pharmaceuticals </br>
+                Sales Recoder </br>
+                Application</h4>
+        </div>
+        <hr />
+        <div class="w3-container">
+            <h5>Menu</h5>
+        </div>
+        <div class="w3-bar-block">
+            <a href="#" class="w3-bar-item w3-button w3-padding-16 w3-hide-large w3-dark-grey w3-hover-black"
+                onclick="w3_close()" title="close menu"><i class="fa fa-remove fa-fw"></i>  Close Menu</a>
+            <a href="dashboard.html" class="w3-bar-item w3-button w3-padding"><i class="fa fa-users fa-fw"></i> 
+                Dashboard</a>
+            <a href="drugRegistration.html" class="w3-bar-item w3-button w3-padding"><i
+                    class="fa fa-eye fa-fw"></i>  Drug-Registration</a>
+            <a href="drugStock.html" class="w3-bar-item w3-button w3-padding"><i class="fa fa-users fa-fw"></i>  Drug-Stock</a>
+
+            <a href="drugSales.html" class="w3-bar-item w3-button w3-padding w3-blue"><i class="fa fa-users fa-fw"></i>  Drug-Sales</a>
+            <a href="report.html" class="w3-bar-item w3-button w3-padding"><i class="fa fa-cog fa-fw"></i> Reports</a><br /><br />
+        </div>
+    </nav>
+
+    <!-- Overlay effect when opening sidebar on small screens -->
+    <div class="w3-overlay w3-hide-large w3-animate-opacity" onclick="w3_close()" style="cursor: pointer"
+        title="close side menu" id="myOverlay"></div>
+
+
+    <!-- !PAGE CONTENT! -->
+    <div class="w3-main" style="margin-left: 300px; margin-top: 43px">
+        <!-- Header -->
+        <header class="w3-container" style="padding-top: 22px">
+            <h5>
+                <b><i class="fa fa-codepen"></i> Registered Drug-Sales</b>
+            </h5>
+        </header>
+
+        <div class="w3-row-padding w3-margin-bottom">
+            <div class="w3-container w3-white w3-padding-16">
+                <div class="w3-col s12">
+                    <div class="w3-col s9">
+                        <h5>Drug-Sales Information</h5>
+                    </div>
+                    <div class="w3-col s3">
+                        <button id="btnClear" onclick="clearClassItems()" class="w3-button w3-sand">
+                            Clear  <i class="fa fa-eraser"></i>
+                        </button>
+                    </div>
+                </div>
+                <table id="tbStudent" class="w3-table w3-striped w3-bordered w3-border w3-hoverable w3-white">
+                    <thead>
+                        <th>S/N</th>
+                        <th>Customer-Name</th>
+                        <th>Registered Drug</th>
+                        <th>Quantity Purchased</th>
+                        <th>Total</th> 
+                        <th></th>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+                <br />
+
+                <button id="btnNewClass" onclick="showAddForm()" class="w3-button w3-dark-grey">
+                    Add New Drug-Sale  <i class="fa fa-arrow-right"></i>
+                </button>
+            </div>
+            <hr />
+        </div>
+    </div>
+        
+    <script src="asset/js/drugSales.js"></script>
+    <script src="asset/js/general.js"></script>
+
+</body>
+
+</html>
